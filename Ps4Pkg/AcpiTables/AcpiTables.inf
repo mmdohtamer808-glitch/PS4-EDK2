@@ -7,7 +7,7 @@
   BASE_NAME      = Ps4AcpiTables
   FILE_GUID      = 3c8d1f6e-5a2b-4e7c-9d0f-8b6a4c2e1d93
   MODULE_TYPE    = USER_DEFINED
-  VERSION_STRING = 1.0
+  VERSION_STRING = 2.0
 
 [Sources]
   Platform.h
